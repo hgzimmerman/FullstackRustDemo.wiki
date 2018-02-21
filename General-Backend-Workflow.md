@@ -70,3 +70,17 @@ User::database_function(user_id, &conn)
     .and_then(|user| Ok(Json(user.into())))
 ```
 This will convert your successful response from your table type, to your response type, and then convert it to JSON when it is turned into an actual HTTP response.
+
+Finally, inside of the `/routes/` file, implement Routable for your type, by putting the names of the route functions into the ROUTES constant, and the route path they should all be superseded by in the PATH constant like so: 
+```rust
+impl Routable for User {
+    const ROUTES: &'static Fn() -> Vec<Route> = &|| routes!
+    [
+        create_user,
+        delete_user,
+        ...
+        ...
+    ];
+    const PATH: &'static str = "/user/";
+}
+```
