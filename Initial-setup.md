@@ -1,4 +1,4 @@
-#### Note, this page assumes you are using Nixos.
+#### Note, this page assumes you are using Nixos, if you use another Linux distribution, you can install the nix package manager, which should allow the following instructions to apply. It also makes the assumption that you are already using nightly rust, which if you are not, you should consult `rustup`'s documentation on how to set that up.
 
 ### Initially:
 1. Run `cargo install cargo-watch`.
