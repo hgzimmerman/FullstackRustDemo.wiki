@@ -16,5 +16,5 @@ The build is known to work on rust toolchain: `rustup default nightly-2018-05-05
 ### Frontend
 1. The repo should be cloned.
 2. Run `cargo install cargo-web`.
-3. Run `rustup target add wasm32-unknown-unknown`.
+3. Run `rustup target add wasm32-unknown-unknown` (no longer strictly necessary, `cargo web build` should pull it in via rustup automatically).
 4. Navigate to `/frontend/app/` and run `cargo web build` to build in release mode.
