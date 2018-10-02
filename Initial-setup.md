@@ -18,3 +18,5 @@ The build is known to work on rust toolchain: `rustup default nightly-2018-05-05
 2. Run `cargo install cargo-web`.
 3. Run `rustup target add wasm32-unknown-unknown` (no longer strictly necessary, `cargo web build` should pull it in via rustup automatically).
 4. Navigate to `/frontend/app/` and run `cargo web build` to build in release mode.
+
+(Frontend builds are broken on Nixos because of rustup not properly utilizing libstdc++.so.6) you may want to try installing it using your standard package manager if you are not using NIXOS.
