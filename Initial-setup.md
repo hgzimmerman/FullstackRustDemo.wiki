@@ -9,9 +9,8 @@
 2. Run `nix-shell`.
 3. Run `cargo install diesel_cli --no-default-features --features "postgres"`. 
 The build is known to work on rust toolchain: `rustup default nightly-2018-05-05`.
-4. Navigate to the `/backend/` directory.
-4. Run `diesel setup`.
-5. Run `diesel migration run`.
+4. Navigate to the `/backend/db` directory.
+5. Run `diesel setup`. This will create the `weekend` db in postgres and should run all existing migrations in the `/backend/db/migrations/` folder (because it already exists).
 6. From either `/backend/` or `/` run `cargo build --release` to build in release mode.
 
 ### Frontend
